@@ -4,7 +4,7 @@ Welcome to the docker-certified-associate wiki!
 
 [Domain-1: Orchestration](https://github.com/suryaval/docker-certified-associate/wiki/Orchestration)
 
-Domain-2: [Image Creation, Management & Registry](https://github.com/suryaval/docker-certified-associate/wiki/Image-Creation,-Management-&-Registry)
+[Domain-2: Image Creation, Management & Registry](https://github.com/suryaval/docker-certified-associate/wiki/Image-Creation,-Management-&-Registry)
 
 [Domain-3: Installation & Configuration](https://github.com/suryaval/docker-certified-associate/wiki/Installation-&-Configuration)
 
