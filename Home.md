@@ -8,8 +8,8 @@ Welcome to the docker-certified-associate wiki!
 
 [Domain-3: Installation & Configuration](https://github.com/suryaval/docker-certified-associate/wiki/Installation-&-Configuration)
 
-Domain-4: [Networks](https://github.com/suryaval/docker-certified-associate/wiki/Networking)
+[Domain-4: Networks](https://github.com/suryaval/docker-certified-associate/wiki/Networking)
 
-Domain-5: Security
+[Domain-5: Security](https://github.com/suryaval/docker-certified-associate/wiki/Security)
 
 Domain-6: Storage & Volumes
