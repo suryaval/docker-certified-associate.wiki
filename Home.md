@@ -12,4 +12,4 @@ Welcome to the docker-certified-associate wiki!
 
 [Domain-5: Security](https://github.com/suryaval/docker-certified-associate/wiki/Security)
 
-Domain-6: Storage & Volumes
+[Domain-6: Storage & Volumes](https://github.com/suryaval/docker-certified-associate/wiki/Storage-&-Volumes)
